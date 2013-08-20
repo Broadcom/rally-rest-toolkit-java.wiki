@@ -30,21 +30,26 @@ All the jars except gson-2.1.jar can be found in [httpcomponents-client-4.2.5-bi
 The gson-2.2.4.jar file can be found in [google-gson-2.2.4-release.zip](http://google-gson.googlecode.com/files/google-gson-2.2.4-release.zip) on Google Code.
 
 #### Managed (Maven)
-Add the rally-rest-api dependency to your pom.xml
+Add the rally-rest-api dependency to your pom.xml:
 
-```xml
-<dependency>
-    <groupId>com.rallydev.rest</groupId>
-    <artifactId>rally-rest-api</artifactId>
-    <version>2.0.2</version>
-</dependency>
-```
+<xml>
+
+	<dependency>
+	    <groupId>com.rallydev.rest</groupId>
+	    <artifactId>rally-rest-api</artifactId>
+	    <version>2.0.2</version>
+	</dependency>
+
+</xml>
 
 ## Usage
 
 In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html):
 
-<java>RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "user@company.com", "password");
+<java>
+
+	RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "user@company.com", "password");
+
 </java>
 
 <p>The parameters for [RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html) are as follows:
@@ -79,7 +84,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 #### Create
 - Method Name: <code>[com.rallydev.rest.RallyRestApi.create](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#create)</code>
-- Parameters: <code>[CreateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/CreateRequest.html) *request</code>
+- Parameters: <code>[CreateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/CreateRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Create the object described by the request parameter. Returns a <code>[CreateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/CreateResponse.html)</code> object containing the results of the request.
 - Example:
@@ -95,7 +100,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 #### Get
 - Method Name: <code>[com.rallydev.rest.RallyRestApi.get](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#get)</code>
-- Parameters: <code>[GetRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/GetRequest.html) *request</code>
+- Parameters: <code>[GetRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/GetRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Retrieve the object described by the request parameter.  Returns a <code>[GetResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/GetResponse.html)</code> object containing the results of the request.
 - Example:
@@ -109,7 +114,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 #### Update
 - Method Name: <code>[com.rallydev.rest.RallyRestApi.update](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#update)</code>
-- Parameters: <code>[UpdateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/UpdateRequest.html) *request</code>
+- Parameters: <code>[UpdateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/UpdateRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Update the object described by the request parameter.  Returns a <code>[UpdateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/UpdateResponse.html)</code> object containing the results of the request.
 - Example:
@@ -125,7 +130,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 #### Delete
 - Method Name: <code>[com.rallydev.rest.RallyRestApi.delete](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#delete)</code>
-- Parameters: <code>[DeleteRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/DeleteRequest.html) *request</code>
+- Parameters: <code>[DeleteRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/DeleteRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Delete the object described by the request parameter.  Returns a [DeleteResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/DeleteResponse.html) object containing the results of the request.
 - Example:
