@@ -404,7 +404,7 @@ brew install gpg
 ```
 * Get a copy of the the gpg key pair archive from Matt Cholick, Kyle Morse, or Charles Ferentchak
 * Place the contents of the key pair archive in ~/.gnupg
-* Add login login information to Sonatype's repository to your ~/.m2/settings.xml (again getting the credentials from Matt, Kyle, or Charles)
+* Add login information to Sonatype's repository to your ~/.m2/settings.xml (again getting the credentials from Matt, Kyle, or Charles)
 
 ```xml
 <settings>
