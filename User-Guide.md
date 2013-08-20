@@ -172,7 +172,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 <java>
 
-    restApi.setWsapiVersion("2.0");
+    restApi.setWsapiVersion("v2.0");
 
 </java>
 
