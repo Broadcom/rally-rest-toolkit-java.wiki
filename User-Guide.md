@@ -183,7 +183,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setApplicationName
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationName(java.lang.String))</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationName(java.lang.String)</code>
 - Parameters: <code>String name*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the name of your application.  This name can be whatever you wish, and is added to the request headers of any web service requests your application makes.  We encourage you to set this value, as it helps track usage of the toolkit.
@@ -196,7 +196,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setApplicationVersion
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVersion(java.lang.String))</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVersion(java.lang.String)</code>
 - Parameters: <code>String version*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the version of the application using the Java Toolkit.  This version can be whatever you wish, and is added to the request headers of any web service requests your application makes.
@@ -208,8 +208,8 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 </java>
 
-#### setApplicationVersion
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVendor(java.lang.String))</code>
+#### setApplicationVendor
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVendor(java.lang.String)</code>
 - Parameters: <code>String vendor*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the vendor of the application using the Java Toolkit.  This name can be whatever you wish (usually your company name), and is added to the request headers of any web service requests your application makes.
@@ -222,7 +222,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setProxy
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setProxy](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setProxy(java.net.URI))</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setProxy](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setProxy(java.net.URI)</code>
 - Parameters: <code>java.net.URI proxy*, String userName, String password</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the proxy server to use, if you connect to Rally through a proxy server.  By default, no proxy is configured.  The userName and password parameters are optional, and are used if your proxy server requires authentication.
@@ -235,7 +235,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### close
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close())</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close()</code>
 - Description: Closes open connections and releases resources.  You should always call this method before your application exits.
 - Example:
 
