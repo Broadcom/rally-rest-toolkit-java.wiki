@@ -240,7 +240,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### close
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close()</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close())</code>
 - Description: Closes open connections and releases resources.  You should always call this method before your application exits.
 - Example:
 
