@@ -77,87 +77,75 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 [RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html) exposes the following public methods:
 
-<table style="table-layout: fixed">
-<tbody>
-<tr>
-<th>Method Name</th>
-<th>Parameters</th>
-<th>Description</th>
-</tr>
+#### Create
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.create](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#create)</code>
+- Parameters: <code>[CreateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/CreateRequest.html) *request</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Create the object described by the request parameter. Returns a <code>[CreateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/CreateResponse.html)</code> object containing the results of the request.
+- Example:
 
-<tr>
-<td>[create](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#create(com.rallydev.rest.request.CreateRequest))</td>
-<td>[CreateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/CreateRequest.html) request*</td>
-<td>Create the object described by the request parameter.  Returns a [CreateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/CreateResponse.html) object containing the results of the request.</td>
-</tr>
-
-<tr>
-<td colspan=3>**Example:**
 <java>
-    JsonObject newDefect = new JsonObject();
-    newDefect.addProperty("Name", "Test Defect");
-    CreateRequest createRequest = new CreateRequest("defect", newDefect);
-    CreateResponse createResponse = restApi.create(createRequest);
+
+	JsonObject newDefect = new JsonObject();
+	newDefect.addProperty("Name", "Test Defect");
+	CreateRequest createRequest = new CreateRequest("defect", newDefect);
+	CreateResponse createResponse = restApi.create(createRequest);
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[get](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#get(com.rallydev.rest.request.GetRequest))</td>
-<td>[GetRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/GetRequest.html) request*</td>
-<td>Retrieve the object described by the request parameter.  Returns a [GetResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/GetResponse.html) object containing the results of the request.</td>
-</tr>
+#### Get
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.get](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#get)</code>
+- Parameters: <code>[GetRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/GetRequest.html) *request</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Retrieve the object described by the request parameter.  Returns a <code>[GetResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/GetResponse.html)</code> object containing the results of the request.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     GetRequest getRequest = new GetRequest("/defect/1234.js");
     GetResponse getResponse = restApi.get(getRequest);
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[update](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#update(com.rallydev.rest.request.UpdateRequest))</td>
-<td>[UpdateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/UpdateRequest.html) request*</td>
-<td>Update the object described by the request parameter.  Returns a [UpdateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/UpdateResponse.html) object containing the results of the request.</td>
-</tr>
+#### Update
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.update](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#update)</code>
+- Parameters: <code>[UpdateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/UpdateRequest.html) *request</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Update the object described by the request parameter.  Returns a <code>[UpdateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/UpdateResponse.html)</code> object containing the results of the request.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     JsonObject updatedDefect = new JsonObject();
     updatedDefect.addProperty("State", "Fixed");
     UpdateRequest updateRequest = new UpdateRequest("/defect/1234.js", updatedDefect);
     UpdateResponse updateResponse = restApi.update(updateRequest);
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[delete](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#delete(com.rallydev.rest.request.DeleteRequest))</td>
-<td>[DeleteRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/DeleteRequest.html) request*</td>
-<td>Delete the object described by the request parameter.  Returns a [DeleteResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/DeleteResponse.html) object containing the results of the request.</td>
-</tr>
+#### Delete
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.delete](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#delete)</code>
+- Parameters: <code>[DeleteRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/DeleteRequest.html) *request</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Delete the object described by the request parameter.  Returns a [DeleteResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/DeleteResponse.html) object containing the results of the request.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     DeleteRequest deleteRequest = new DeleteRequest("/defect/1234.js");
     DeleteResponse deleteResponse = restApi.delete(deleteRequest);
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[query](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#query(com.rallydev.rest.request.QueryRequest))</td>
-<td>[QueryRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/QueryRequest.html) request*</td>
-<td>Query for objects matching the specified request.  By default one page of data will be returned.  Paging will automatically be performed if a limit is set on the request.  Returns a [QueryResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/QueryResponse.html) object containing the results of the request.</td>
-</tr>
+#### Query
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.query](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#query)</code>
+- Parameters: <code>[QueryRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/QueryRequest.html) request*</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Query for objects matching the specified request.  By default one page of data will be returned.  Paging will automatically be performed if a limit is set on the request.  Returns a <code>[QueryResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/QueryResponse.html)</code>object containing the results of the request.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     QueryRequest defectRequest = new QueryRequest("defect");
 
     defectRequest.setFetch(new Fetch("FormattedID", "Name", "State", "Priority"));
@@ -169,113 +157,94 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
     QueryResponse queryResponse = restApi.query(defectRequest);
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[setWsapiVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setWsapiVersion(java.lang.String))</td>
-<td>String wsapiVersion*</td>
-<td>Specifies the version of Rally's web services API to use.  Defaults to 1.33</td>
-</tr>
+#### setWsapiVersion
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setWsapiVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setWsapiVersion)</code>
+- Parameters: <code>String wsapiVersion*</code>
+- <div>&nbsp; * = required parameter</div>
+- Description:Specifies the version of Rally's web services API to use.  Defaults to v2.0
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
-    restApi.setWsapiVersion("1.29");
+
+    restApi.setWsapiVersion("2.0");
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[getWsapiVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#getWsapiVersion())</td>
-<td> </td>
-<td>Gets the version of Rally's web services that the Toolkit is configured to use.</td>
-</tr>
+#### getWsapiVersion
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setWsapiVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#getWsapiVersion)</code>
+- Description: Returns the version of Rally's web services that the Toolkit is configured to use.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
-    String version = restApi.getWsapiVersion();
+    
+	String version = restApi.getWsapiVersion();
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationName(java.lang.String))</td>
-<td>String name*</td>
-<td>Set the name of your application.  This name can be whatever you wish, and is added to the request headers of any web service requests your application makes.  We encourage you to set this value, as it helps track usage of the toolkit.</td>
-</tr>
+#### setApplicationName
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationName(java.lang.String))</code>
+- Parameters: <code>String name*</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Set the name of your application.  This name can be whatever you wish, and is added to the request headers of any web service requests your application makes.  We encourage you to set this value, as it helps track usage of the toolkit.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     restApi.setApplicationName("Universal Rally Data Extractor");
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[setApplicationVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVersion(java.lang.String))</td>
-<td>String version*</td>
-<td>Set the version of the application using the Java Toolkit.  This version can be whatever you wish, and is added to the request headers of any web service requests your application makes.</td>
-</tr>
+#### setApplicationVersion
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVersion(java.lang.String))</code>
+- Parameters: <code>String version*</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Set the version of the application using the Java Toolkit.  This version can be whatever you wish, and is added to the request headers of any web service requests your application makes.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     restApi.setApplicationVersion("1.1");
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[setApplicationVendor](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVendor(java.lang.String)l)</td>
-<td>String vendor*</td>
-<td>Set the vendor of the application using the Java Toolkit.  This name can be whatever you wish (usually your company name), and is added to the request headers of any web service requests your application makes.</td>
-</tr>
+#### setApplicationVersion
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVendor(java.lang.String))</code>
+- Parameters: <code>String vendor*</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Set the vendor of the application using the Java Toolkit.  This name can be whatever you wish (usually your company name), and is added to the request headers of any web service requests your application makes.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     restApi.setApplicationVendor("My Company, Inc.");
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[setProxy](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setProxy(java.net.URI))</td>
-<td>java.net.URI proxy*
-String userName
-String password</td>
-<td>Set the proxy server to use, if you connect to Rally through a proxy server.  By default, no proxy is configured.  The userName and password parameters are optional, and are used if your proxy server requires authentication.</td>
-</tr>
+#### setProxy
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setProxy](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setProxy(java.net.URI))</code>
+- Parameters: <code>java.net.URI proxy*, String userName, String password</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Set the proxy server to use, if you connect to Rally through a proxy server.  By default, no proxy is configured.  The userName and password parameters are optional, and are used if your proxy server requires authentication.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     restApi.setProxy(new URI("http://myproxy.mycompany.com"), "MyProxyUsername", "MyProxyPassword");
+
 </java>
-</td>
-</tr>
 
-<tr>
-<td>[close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close())</td>
-<td> </td>
-<td>Closes open connections and releases resources.  You should always call this method before your application exits.</td>
-</tr>
+#### close
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close())</code>
+- Description: Closes open connections and releases resources.  You should always call this method before your application exits.
+- Example:
 
-<tr>
-<td colspan=3>**Example:**
 <java>
+
     restApi.close();
+
 </java>
-</td>
-</tr>
 
-</tbody>
-</table>
-
-&nbsp; * = required parameter</div>
 
 ## </a>Examples
 
