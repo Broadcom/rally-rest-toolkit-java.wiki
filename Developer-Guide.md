@@ -42,4 +42,8 @@ mvn release:prepare
 mvn release:perform
 ```
 
-Finally, draft a Github release from the tag created by Maven.
+* Log in to https://oss.sonatype.org/index.html (same credentials as settings.xml)
+* Select the closed staging repository for com.rallydev (the release step generated this)
+* Click release
+   * The [guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) has step-by-step instructions and screenshots for releasing the staged repository in step 8a. The first half of step 8a, closing the staging directory, was already done by the nexus-staging-maven-plugin
+* Finally, draft a Github release from the tag created by Maven.
