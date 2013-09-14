@@ -1,4 +1,3 @@
-## Development
 ### Releasing to Maven central
 #### One-time Setup
 * Install Maven 3
