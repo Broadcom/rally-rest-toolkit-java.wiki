@@ -4,7 +4,7 @@ The Java Toolkit for Rally REST API provides an intuitive Java API for accessing
 
 It provides a rich set of capabilities for querying, along with methods for creating, reading, updating, and deleting individual items.
 
-[Download](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/2.0.4/rally-rest-api-2.0.4.jar)
+[Download](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/v2.1.1/rally-rest-api-2.1.1.jar)
 
 [Full API documentation](http://rallytools.github.io/RallyRestToolkitForJava/)
 
@@ -15,7 +15,7 @@ It provides a rich set of capabilities for querying, along with methods for crea
 Create a new Java project in your favorite IDE.
 
 #### Manual
-Add [rally-rest-api-2.0.4.jar](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/2.0.4/rally-rest-api-2.0.4.jar) appropriate to your version of JDK to your classpath.
+Add [rally-rest-api-2.1.1.jar](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/v2.1.1/rally-rest-api-2.1.1.jar) appropriate to your version of JDK to your classpath.
 
 You will also need to add the following jars:
 
@@ -37,22 +37,23 @@ Add the rally-rest-api dependency to your pom.xml:
 	<dependency>
 	    <groupId>com.rallydev.rest</groupId>
 	    <artifactId>rally-rest-api</artifactId>
-	    <version>2.0.4</version>
+	    <version>2.1.1</version>
 	</dependency>
 
 </xml>
 
 ## Usage
 
-In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html):
+In your main method, instantiate a new [RallyRestApi]
+(https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html):
 
 <java>
 
-	RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "user@company.com", "password");
+	RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "_fad8f7HD348");
 
 </java>
 
-<p>The parameters for [RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html) are as follows:
+<p>The parameters for [RallyRestApi](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html) are as follows:
 
 <table><tbody>
 <tr>
@@ -66,27 +67,22 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 <td><font face= Courier, Courier New, monospace><font color ="#0000FF">"https://rally1.rallydev.com"</font></font></td>
 </tr>
 <tr>
-<td>userName*</td>
-<td>The username to connect to Rally with.</td>
-<td><font face= Courier, Courier New, monospace><font color ="#0000FF">"user@company.com"</font></font></td>
-</tr>
-<tr>
-<td>password*</td>
-<td>The password to connect to Rally with.</td>
-<td><font face= Courier, Courier New, monospace><font color ="#0000FF">"password"</font></font></td>
+<td>apiKey*</td>
+<td>The API Key to connect to Rally with.</td>
+<td><font face= Courier, Courier New, monospace><font color ="#0000FF">"_fad8f7HD348"</font></font></td>
 </tr>
 </tbody></table>
 &nbsp; * = required parameter
 
 ## <a name="Java-PublicMethods"></a>Public Methods
 
-[RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html) exposes the following public methods:
+[RallyRestApi](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html) exposes the following public methods:
 
 #### Create
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.create](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#create)</code>
-- Parameters: <code>[CreateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/CreateRequest.html) request*</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.create](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#create)</code>
+- Parameters: <code>[CreateRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/CreateRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
-- Description: Create the object described by the request parameter. Returns a <code>[CreateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/CreateResponse.html)</code> object containing the results of the request.
+- Description: Create the object described by the request parameter. Returns a <code>[CreateResponse](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/response/CreateResponse.html)</code> object containing the results of the request.
 - Example:
 
 <java>
@@ -99,10 +95,10 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### Get
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.get](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#get)</code>
-- Parameters: <code>[GetRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/GetRequest.html) request*</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.get](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#get)</code>
+- Parameters: <code>[GetRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/GetRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
-- Description: Retrieve the object described by the request parameter.  Returns a <code>[GetResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/GetResponse.html)</code> object containing the results of the request.
+- Description: Retrieve the object described by the request parameter.  Returns a <code>[GetResponse](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/response/GetResponse.html)</code> object containing the results of the request.
 - Example:
 
 <java>
@@ -113,10 +109,10 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### Update
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.update](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#update)</code>
-- Parameters: <code>[UpdateRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/UpdateRequest.html) request*</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.update](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#update)</code>
+- Parameters: <code>[UpdateRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/UpdateRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
-- Description: Update the object described by the request parameter.  Returns a <code>[UpdateResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/UpdateResponse.html)</code> object containing the results of the request.
+- Description: Update the object described by the request parameter.  Returns a <code>[UpdateResponse](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/response/UpdateResponse.html)</code> object containing the results of the request.
 - Example:
 
 <java>
@@ -129,10 +125,10 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### Delete
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.delete](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#delete)</code>
-- Parameters: <code>[DeleteRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/DeleteRequest.html) request*</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.delete](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#delete)</code>
+- Parameters: <code>[DeleteRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/DeleteRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
-- Description: Delete the object described by the request parameter.  Returns a [DeleteResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/DeleteResponse.html) object containing the results of the request.
+- Description: Delete the object described by the request parameter.  Returns a [DeleteResponse](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/response/DeleteResponse.html) object containing the results of the request.
 - Example:
 
 <java>
@@ -143,10 +139,10 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### Query
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.query](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#query)</code>
-- Parameters: <code>[QueryRequest](https://docs.rallydev.com/javarestapi/com/rallydev/rest/request/QueryRequest.html) request*</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.query](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#query)</code>
+- Parameters: <code>[QueryRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/QueryRequest.html) request*</code>
 - <div>&nbsp; * = required parameter</div>
-- Description: Query for objects matching the specified request.  By default one page of data will be returned.  Paging will automatically be performed if a limit is set on the request.  Returns a <code>[QueryResponse](https://docs.rallydev.com/javarestapi/com/rallydev/rest/response/QueryResponse.html)</code>object containing the results of the request.
+- Description: Query for objects matching the specified request.  By default one page of data will be returned.  Paging will automatically be performed if a limit is set on the request.  Returns a <code>[QueryResponse](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/response/QueryResponse.html)</code>object containing the results of the request.
 - Example:
 
 <java>
@@ -164,7 +160,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setWsapiVersion
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setWsapiVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setWsapiVersion)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setWsapiVersion](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#setWsapiVersion)</code>
 - Parameters: <code>String wsapiVersion*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description:Specifies the version of Rally's web services API to use.  Defaults to v2.0
@@ -177,7 +173,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### getWsapiVersion
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setWsapiVersion](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#getWsapiVersion)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setWsapiVersion](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#getWsapiVersion)</code>
 - Description: Returns the version of Rally's web services that the Toolkit is configured to use.
 - Example:
 
@@ -188,7 +184,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setApplicationName
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationName(java.lang.String)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#setApplicationName(java.lang.String)</code>
 - Parameters: <code>String name*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the name of your application.  This name can be whatever you wish, and is added to the request headers of any web service requests your application makes.  We encourage you to set this value, as it helps track usage of the toolkit.
@@ -201,7 +197,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setApplicationVersion
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVersion(java.lang.String)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#setApplicationVersion(java.lang.String)</code>
 - Parameters: <code>String version*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the version of the application using the Java Toolkit.  This version can be whatever you wish, and is added to the request headers of any web service requests your application makes.
@@ -214,7 +210,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setApplicationVendor
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setApplicationVendor(java.lang.String)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setApplicationName](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#setApplicationVendor(java.lang.String)</code>
 - Parameters: <code>String vendor*</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the vendor of the application using the Java Toolkit.  This name can be whatever you wish (usually your company name), and is added to the request headers of any web service requests your application makes.
@@ -227,7 +223,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### setProxy
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.setProxy](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#setProxy(java.net.URI)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.setProxy](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#setProxy(java.net.URI)</code>
 - Parameters: <code>java.net.URI proxy*, String userName, String password</code>
 - <div>&nbsp; * = required parameter</div>
 - Description: Set the proxy server to use, if you connect to Rally through a proxy server.  By default, no proxy is configured.  The userName and password parameters are optional, and are used if your proxy server requires authentication.
@@ -240,7 +236,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 </java>
 
 #### close
-- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html#close)</code>
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.close](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#close)</code>
 - Description: Closes open connections and releases resources.  You should always call this method before your application exits.
 - Example:
 
@@ -253,7 +249,7 @@ In your main method, instantiate a new [RallyRestApi](https://docs.rallydev.com/
 
 ## </a>Examples
 
-The following code illustrates how to create, read, update, and delete a defect using the [RallyRestApi](https://docs.rallydev.com/javarestapi/com/rallydev/rest/RallyRestApi.html) object.
+The following code illustrates how to create, read, update, and delete a defect using the [RallyRestApi](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html) object.
 
 <java>
 
@@ -278,7 +274,7 @@ The following code illustrates how to create, read, update, and delete a defect 
 	    public static void main(String[] args) throws URISyntaxException, IOException {
 	
 	        //Create and configure a new instance of RallyRestApi
-	        RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "user@company.com", "password");
+	        RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "_fad8f7HD348");
 	        restApi.setApplicationName("CrudExample");
 	
 	        try {
@@ -348,7 +344,7 @@ The following code illustrates how to query for the top 5 highest priority defec
 	    public static void main(String[] args) throws URISyntaxException, IOException {
 	
 	        //Create and configure a new instance of RallyRestApi
-	        RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "user@company.com", "password");
+	        RallyRestApi restApi = new RallyRestApi(new URI("https://rally1.rallydev.com"), "_fad8f7HD348");
 	        restApi.setApplicationName("QueryExample");
 	
 	        try {
