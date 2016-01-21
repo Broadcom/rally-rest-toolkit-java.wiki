@@ -30,6 +30,7 @@ brew install gpg
 This is a stripped down version of a much, much longer guide https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
 
 * Prepare the release (create tag & update pom)
+
 (Make sure you have ssh keys set up for your git repo so mvn can auto push as part of this process)
 
 ```bash
