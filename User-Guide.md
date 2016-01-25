@@ -74,6 +74,8 @@ In your main method, instantiate a new [RallyRestApi]
 </tbody></table>
 &nbsp; * = required parameter
 
+[Need help generating API Keys?](https://help.rallydev.com/rally-application-manager)
+
 ## <a name="Java-PublicMethods"></a>Public Methods
 
 [RallyRestApi](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html) exposes the following public methods:
