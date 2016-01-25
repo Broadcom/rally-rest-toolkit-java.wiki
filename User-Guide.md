@@ -4,7 +4,7 @@ The Java Toolkit for Rally REST API provides an intuitive Java API for accessing
 
 It provides a rich set of capabilities for querying, along with methods for creating, reading, updating, and deleting individual items.
 
-[Download](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/v2.1.1/rally-rest-api-2.1.1.jar)
+[Download](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/v2.1.2/rally-rest-api-2.1.2.jar)
 
 [Full API documentation](http://rallytools.github.io/RallyRestToolkitForJava/)
 
@@ -15,7 +15,7 @@ It provides a rich set of capabilities for querying, along with methods for crea
 Create a new Java project in your favorite IDE.
 
 #### Manual
-Add [rally-rest-api-2.1.1.jar](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/v2.1.1/rally-rest-api-2.1.1.jar) appropriate to your version of JDK to your classpath.
+Add [rally-rest-api-2.1.2.jar](https://github.com/RallyTools/RallyRestToolkitForJava/releases/download/v2.1.2/rally-rest-api-2.1.2.jar) appropriate to your version of JDK to your classpath.
 
 You will also need to add the following jars:
 
@@ -37,7 +37,7 @@ Add the rally-rest-api dependency to your pom.xml:
 	<dependency>
 	    <groupId>com.rallydev.rest</groupId>
 	    <artifactId>rally-rest-api</artifactId>
-	    <version>2.1.1</version>
+	    <version>2.1.2</version>
 	</dependency>
 
 </xml>
