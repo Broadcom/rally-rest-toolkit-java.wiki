@@ -126,6 +126,27 @@ In your main method, instantiate a new [RallyRestApi]
 
 </java>
 
+
+#### Update Collection
+- Method Name: <code>[com.rallydev.rest.RallyRestApi.updateCollection](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#updateCollection)</code>
+- Parameters: <code>[CollectionUpdateRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/CollectionUpdateRequest.html) request*</code>
+- <div>&nbsp; * = required parameter</div>
+- Description: Add items to, or remove items from the collection specified in the request parameter.  Returns a <code>[CollectionUpdateResponse](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/response/CollectionUpdateResponse.html)</code> object containing the results of the request.
+- Example:
+
+<java>
+
+    JsonArray tagRefs = new JsonArray();
+    JsonObject tagRef = new JsonObject();
+    tagRef.addProperty("_ref", "/tag/12345");
+    tagRefs.add(tagRef);
+
+    CollectionUpdateRequest defectTagCollectionAddRequest = new CollectionUpdateRequest("/defect/23456/tags", tagRefs, true);
+    storyTagCollectionAddRequest.setFetch(new Fetch("Name"));
+    CollectionUpdateResponse defectTagCollectionAddResponse = restApi.updateCollection(defectTagCollectionAddRequest);
+            
+</java>
+
 #### Delete
 - Method Name: <code>[com.rallydev.rest.RallyRestApi.delete](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/RallyRestApi.html#delete)</code>
 - Parameters: <code>[DeleteRequest](https://rallytools.github.io/RallyRestToolkitForJava/com/rallydev/rest/request/DeleteRequest.html) request*</code>
